@@ -18,7 +18,7 @@ const InstagramIcon = ({ className }: { className?: string }) => (
 
 export default function Home() {
   return (
-    <main className="relative min-h-screen bg-black text-zinc-100 flex flex-col items-center py-16 px-6 sm:px-12 font-sans selection:bg-zinc-800 overflow-hidden">
+    <main className="relative min-h-screen bg-gradient-to-b from-zinc-900 to-black text-zinc-100 flex flex-col items-center py-16 px-6 sm:px-12 font-sans selection:bg-zinc-800 overflow-hidden">
       {/* Background Floating 3D-ish Rifle */}
       <div 
         className="absolute inset-0 pointer-events-none flex items-center justify-center z-0 overflow-hidden"
@@ -33,7 +33,7 @@ export default function Home() {
             repeat: Infinity,
             ease: "easeInOut"
           }}
-          className="w-[800px] sm:w-[1000px] opacity-10 text-white"
+          className="w-[800px] sm:w-[1200px] opacity-[0.04] text-white"
         >
           <svg viewBox="0 0 100 40" className="w-full h-full fill-current" preserveAspectRatio="xMidYMid meet">
             {/* Stock */}
@@ -63,7 +63,7 @@ export default function Home() {
         </motion.div>
       </div>
 
-      <div className="relative z-10 w-full max-w-md flex flex-col items-center">
+      <div className="relative z-10 w-full max-w-md md:max-w-4xl lg:max-w-5xl flex flex-col items-center">
         {/* Profile / Logo Section */}
         <div className="relative w-32 h-32 mb-6 rounded-full overflow-hidden border-2 border-zinc-800 bg-zinc-950 flex items-center justify-center shadow-[0_0_20px_rgba(255,255,255,0.05)]">
           <Skull className="w-12 h-12 text-zinc-700 absolute" />
@@ -78,23 +78,23 @@ export default function Home() {
 
         {/* Title & Description */}
         <h1 className="text-3xl font-bold tracking-wider uppercase mb-2">ASW Airsoft</h1>
-        <p className="text-zinc-400 text-center mb-10 text-sm max-w-xs">
+        <p className="text-zinc-400 text-center mb-10 text-sm max-w-xs md:max-w-md md:text-base">
           Acessórios táticos e equipamentos para Airsoft. Entre em contato!
         </p>
 
         {/* Links Section */}
-        <div className="w-full flex flex-col gap-4">
+        <div className="w-full flex flex-col gap-4 md:gap-6">
           <a
             href="https://wa.me/5519994442385" 
             target="_blank"
             rel="noopener noreferrer"
-            className="group relative w-full flex items-center p-4 bg-zinc-900 border border-zinc-800 rounded-xl hover:bg-zinc-800 transition-all duration-300 hover:border-zinc-700 overflow-hidden"
+            className="group relative w-full flex items-center p-4 md:p-6 lg:p-8 bg-zinc-900/10 backdrop-blur-sm border border-zinc-800/30 rounded-xl hover:bg-zinc-800/30 transition-all duration-300 hover:border-zinc-700 overflow-hidden shadow-lg hover:shadow-xl"
           >
-            <div className="absolute left-0 top-0 bottom-0 w-1 bg-green-500 opacity-40 group-hover:opacity-100 transition-opacity"></div>
-            <div className="flex items-center justify-center w-10 h-10 rounded-full bg-zinc-800/50 group-hover:bg-green-500/10 transition-colors shrink-0">
-              <WhatsAppIcon className="w-5 h-5 text-zinc-300 group-hover:text-green-400 transition-colors" />
+            <div className="absolute left-0 top-0 bottom-0 w-1 md:w-2 bg-green-500 opacity-40 group-hover:opacity-100 transition-opacity"></div>
+            <div className="flex items-center justify-center w-10 h-10 md:w-14 md:h-14 rounded-full bg-zinc-800/50 group-hover:bg-green-500/10 transition-colors shrink-0">
+              <WhatsAppIcon className="w-5 h-5 md:w-7 md:h-7 text-zinc-300 group-hover:text-green-400 transition-colors" />
             </div>
-            <span className="flex-1 text-center font-medium mr-10 group-hover:text-white transition-colors">
+            <span className="flex-1 text-center font-medium md:text-lg lg:text-xl mr-10 md:mr-14 group-hover:text-white transition-colors">
               Falar com Vendedor
             </span>
           </a>
@@ -103,13 +103,13 @@ export default function Home() {
             href="https://www.instagram.com/aswairsoft/" 
             target="_blank"
             rel="noopener noreferrer"
-            className="group relative w-full flex items-center p-4 bg-zinc-900 border border-zinc-800 rounded-xl hover:bg-zinc-800 transition-all duration-300 hover:border-zinc-700 overflow-hidden"
+            className="group relative w-full flex items-center p-4 md:p-6 lg:p-8 bg-zinc-900/10 backdrop-blur-sm border border-zinc-800/30 rounded-xl hover:bg-zinc-800/30 transition-all duration-300 hover:border-zinc-700 overflow-hidden shadow-lg hover:shadow-xl"
           >
-            <div className="absolute left-0 top-0 bottom-0 w-1 bg-pink-500 opacity-40 group-hover:opacity-100 transition-opacity"></div>
-            <div className="flex items-center justify-center w-10 h-10 rounded-full bg-zinc-800/50 group-hover:bg-pink-500/10 transition-colors shrink-0">
-              <InstagramIcon className="w-5 h-5 text-zinc-300 group-hover:text-pink-400 transition-colors" />
+            <div className="absolute left-0 top-0 bottom-0 w-1 md:w-2 bg-pink-500 opacity-40 group-hover:opacity-100 transition-opacity"></div>
+            <div className="flex items-center justify-center w-10 h-10 md:w-14 md:h-14 rounded-full bg-zinc-800/50 group-hover:bg-pink-500/10 transition-colors shrink-0">
+              <InstagramIcon className="w-5 h-5 md:w-7 md:h-7 text-zinc-300 group-hover:text-pink-400 transition-colors" />
             </div>
-            <span className="flex-1 text-center font-medium mr-10 group-hover:text-white transition-colors">
+            <span className="flex-1 text-center font-medium md:text-lg lg:text-xl mr-10 md:mr-14 group-hover:text-white transition-colors">
               Nosso Instagram
             </span>
           </a>
