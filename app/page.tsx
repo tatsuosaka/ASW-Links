@@ -21,22 +21,19 @@ export default function Home() {
     <main className="relative min-h-screen bg-black text-zinc-100 flex flex-col items-center py-16 px-6 sm:px-12 font-sans selection:bg-zinc-800 overflow-hidden">
       {/* Background Floating 3D-ish Rifle */}
       <div 
-        className="absolute inset-0 pointer-events-none flex items-center justify-center z-0"
-        style={{ perspective: 1000 }}
+        className="absolute inset-0 pointer-events-none flex items-center justify-center z-0 overflow-hidden"
       >
         <motion.div
           animate={{
-            y: [-20, 20, -20],
-            rotateX: [20, -20, 20],
-            rotateY: [-25, 25, -25],
-            rotateZ: [-5, 5, -5]
+            y: [-15, 15, -15],
+            rotate: [-45, -40, -45]
           }}
           transition={{
-            duration: 10,
+            duration: 8,
             repeat: Infinity,
             ease: "easeInOut"
           }}
-          className="w-[180%] sm:w-[120%] max-w-5xl opacity-[0.04] text-white"
+          className="w-[800px] sm:w-[1000px] opacity-10 text-white"
         >
           <svg viewBox="0 0 100 40" className="w-full h-full fill-current" preserveAspectRatio="xMidYMid meet">
             {/* Stock */}
@@ -93,7 +90,7 @@ export default function Home() {
             rel="noopener noreferrer"
             className="group relative w-full flex items-center p-4 bg-zinc-900 border border-zinc-800 rounded-xl hover:bg-zinc-800 transition-all duration-300 hover:border-zinc-700 overflow-hidden"
           >
-            <div className="absolute left-0 top-0 bottom-0 w-1 bg-green-500 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            <div className="absolute left-0 top-0 bottom-0 w-1 bg-green-500 opacity-40 group-hover:opacity-100 transition-opacity"></div>
             <div className="flex items-center justify-center w-10 h-10 rounded-full bg-zinc-800/50 group-hover:bg-green-500/10 transition-colors shrink-0">
               <WhatsAppIcon className="w-5 h-5 text-zinc-300 group-hover:text-green-400 transition-colors" />
             </div>
@@ -108,7 +105,7 @@ export default function Home() {
             rel="noopener noreferrer"
             className="group relative w-full flex items-center p-4 bg-zinc-900 border border-zinc-800 rounded-xl hover:bg-zinc-800 transition-all duration-300 hover:border-zinc-700 overflow-hidden"
           >
-            <div className="absolute left-0 top-0 bottom-0 w-1 bg-pink-500 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            <div className="absolute left-0 top-0 bottom-0 w-1 bg-pink-500 opacity-40 group-hover:opacity-100 transition-opacity"></div>
             <div className="flex items-center justify-center w-10 h-10 rounded-full bg-zinc-800/50 group-hover:bg-pink-500/10 transition-colors shrink-0">
               <InstagramIcon className="w-5 h-5 text-zinc-300 group-hover:text-pink-400 transition-colors" />
             </div>
