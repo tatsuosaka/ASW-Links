@@ -1,0 +1,6 @@
+{
+  "name": "ASW Airsoft Links",
+  "description": "Página de links para contato e redes sociais da ASW Airsoft.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
