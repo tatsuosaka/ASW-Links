@@ -100,6 +100,21 @@ export default function Home() {
           </a>
 
           <a
+            href="https://chat.whatsapp.com/JqcoFnowG4l1Rq1THf79GW" 
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group relative w-full flex items-center p-4 md:p-6 lg:p-8 bg-zinc-900/10 backdrop-blur-sm border border-zinc-800/30 rounded-xl hover:bg-zinc-800/30 transition-all duration-300 hover:border-zinc-700 overflow-hidden shadow-lg hover:shadow-xl"
+          >
+            <div className="absolute left-0 top-0 bottom-0 w-1 md:w-2 bg-green-500 opacity-40 group-hover:opacity-100 transition-opacity"></div>
+            <div className="flex items-center justify-center w-10 h-10 md:w-14 md:h-14 rounded-full bg-zinc-800/50 group-hover:bg-green-500/10 transition-colors shrink-0">
+              <WhatsAppIcon className="w-5 h-5 md:w-7 md:h-7 text-zinc-300 group-hover:text-green-400 transition-colors" />
+            </div>
+            <span className="flex-1 text-center font-medium md:text-lg lg:text-xl mr-10 md:mr-14 group-hover:text-white transition-colors">
+              Grupo do WhatsApp
+            </span>
+          </a>
+
+          <a
             href="https://www.instagram.com/aswairsoft/" 
             target="_blank"
             rel="noopener noreferrer"
